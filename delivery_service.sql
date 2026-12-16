@@ -28,3 +28,10 @@ VALUES
 ('yassine', '0623456789', 'motorcycle', 'Courier'),
 ('hamza', '0634567890', 'car', 'Courier'),
 ('mehdi', '0645678901', 'motorcycle', 'Courier');
+
+
+
+INSERT INTO deliveries
+(order_reference, description, amount, status, delivery_date, courier_id)
+VALUES
+(99999, 'Office supplies delivery', 275.00, 'pending', '2026-12-20', 7);
